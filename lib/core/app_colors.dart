@@ -8,19 +8,19 @@ abstract class AppColors {
 class LightColor implements AppColors {
   @override
   Color primaryColor() {
-    return Color(0xFF0E3A99);
+    return const Color(0xFF0E3A99);
   }
 
   @override
   Color greyColor() {
-    return Color(0xFF686868);
+    return const Color(0xFF686868);
   }
 }
 
 class DarkColor implements AppColors {
   @override
   Color greyColor() {
-    return Color(0xFF686868);
+    return const Color(0xFF686868);
   }
 
   @override

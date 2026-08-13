@@ -18,12 +18,12 @@ void main() async {
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   runApp(
     EasyLocalization(
-      supportedLocales: [Locale('en'), Locale('ar')],
+      supportedLocales: const [Locale('en'), Locale('ar')],
       path: 'assets/translations',
-      fallbackLocale: Locale('en'),
+      fallbackLocale: const Locale('en'),
       child: ChangeNotifierProvider(
         create: (context) => ThemeProvider(),
-        child: MyApp(),
+        child: const MyApp(),
       ),
     ),
   );
@@ -43,14 +43,14 @@ class MyApp extends StatelessWidget {
       darkTheme: MyThemeData.darkTheme,
       themeMode: provider.themeMode,
       routes: {
-        OnboardingScreen.routeName: (c) => OnboardingScreen(),
-        LoginScreen.routeName: (c) => LoginScreen(),
-        RegisterScreen.routeName: (c) => RegisterScreen(),
-        ForgetPasswordScreen.routeName: (c) => ForgetPasswordScreen(),
-        HomeScreen.routeName: (c) => HomeScreen(),
-        AddEventScreen.routeName: (c) => AddEventScreen(),
+        OnboardingScreen.routeName: (c) => const OnboardingScreen(),
+        LoginScreen.routeName: (c) => const LoginScreen(),
+        RegisterScreen.routeName: (c) => const RegisterScreen(),
+        ForgetPasswordScreen.routeName: (c) => const ForgetPasswordScreen(),
+        HomeScreen.routeName: (c) => const HomeScreen(),
+        AddEventScreen.routeName: (c) => const AddEventScreen(),
       },
-      initialRoute: HomeScreen.routeName,
+      initialRoute: OnboardingScreen.routeName, // ← غيرت هنا لـ Onboarding
       debugShowCheckedModeBanner: false,
     );
   }

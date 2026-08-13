@@ -35,4 +35,6 @@ class FirebaseFunctions {
     }
     return collection.where("category", isEqualTo: id).snapshots();
   }
+
+  static Object? getCurrentUser() {}
 }
